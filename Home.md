@@ -1,0 +1,2 @@
+- [sonots/alerty](https://github.com/sonots/alerty)
+- [sonots/alerty-plugin-slack](https://github.com/sonots/alerty-plugin-slack)
